@@ -1,0 +1,19 @@
+# окружения и кэш
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# секреты
+.env
+secretkeys.py
+
+# данные и артефакты
+data/
+models/
+mlruns/
+mlflow.db
+*.pkl
